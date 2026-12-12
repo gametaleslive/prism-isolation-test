@@ -13,3 +13,7 @@ export function isValidUsername(username) {
 export function isValidAge(age) {
   return Number.isInteger(age) && age >= 18 && age <= 120;
 }
+
+export function normalizeUsername(username) {
+  return username.trim().toLowerCase();
+}
