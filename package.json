@@ -1,0 +1,10 @@
+{
+  "name": "prism-isolation-test",
+  "version": "1.0.0",
+  "description": "A small multi-file Node.js application for PR review testing",
+  "type": "module",
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "node --test"
+  }
+}
