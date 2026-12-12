@@ -7,7 +7,7 @@ try {
     age: 21
   });
 
-  console.log("Registered users:", getUsers());
+  console.log("PRism failure-notification test initiated:", getUsers());
 } catch (error) {
   console.error("Registration failed:", error.message);
 }
